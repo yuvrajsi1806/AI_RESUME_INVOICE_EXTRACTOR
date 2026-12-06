@@ -1,0 +1,13 @@
+Name: Rahul Sharma
+Email: rahul.sharma@gmail.com
+Phone: 9876543210
+
+Skills:
+Python, Java, SQL, Machine Learning, Power BI
+
+Education:
+BE Computer Engineering
+ABC Engineering College
+
+Experience:
+Data Analyst Intern at ABC Technologies.

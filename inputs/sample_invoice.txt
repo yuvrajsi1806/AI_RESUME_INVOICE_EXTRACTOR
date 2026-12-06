@@ -1,0 +1,15 @@
+Invoice Number: INV-2026-001
+Invoice Date: 05 December 2026
+
+Vendor: ABC Technologies
+Customer: Rahul Sharma
+
+Currency: INR
+
+Subtotal: 10000
+Tax: 1800
+Total: 11800
+
+Items:
+Software Development Service - 8000
+Technical Support - 2000
